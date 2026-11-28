@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  wellterm app icon, simplified for 16-32 px (no shine, bolder prompt, fills the canvas).
+  Original artwork made for this project (MIT, same as the code).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="water" cx="0.36" cy="0.30" r="0.85">
+      <stop offset="0" stop-color="#3cc8d6"/>
+      <stop offset="0.5" stop-color="#16788a"/>
+      <stop offset="1" stop-color="#0a3a46"/>
+    </radialGradient>
+  </defs>
+  <rect x="40" y="40" width="944" height="944" rx="210" fill="#4f6077"/>
+  <rect x="96" y="96" width="832" height="832" rx="170" fill="url(#water)"/>
+  <path d="M 300 360 L 480 512 L 300 664" fill="none" stroke="#f4fbfc"
+        stroke-width="96" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="530" y="600" width="210" height="84" rx="20" fill="#f0c674"/>
+</svg>

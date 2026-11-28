@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  wellterm app icon. Original artwork made for this project (MIT, same as the code).
+  Concept: looking down into a well. A glossy teal water surface inside a stone rim,
+  with a shell prompt (› and an amber cursor) floating on it.
+  Canvas: 1024x1024 on the macOS icon grid (824x824 tile, 100px margin).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a7d95"/>
+      <stop offset="1" stop-color="#2a3646"/>
+    </linearGradient>
+    <radialGradient id="water" cx="0.36" cy="0.30" r="0.85">
+      <stop offset="0" stop-color="#3cc8d6"/>
+      <stop offset="0.48" stop-color="#16788a"/>
+      <stop offset="1" stop-color="#08303a"/>
+    </radialGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <!-- Stone rim -->
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#rim)" filter="url(#shadow)"/>
+  <!-- Water -->
+  <rect x="128" y="128" width="768" height="768" rx="158" fill="url(#water)"/>
+
+  <!-- Shine: a reflection following the top-left corner of the water -->
+  <path d="M 200 450 L 200 350 A 150 150 0 0 1 350 200 L 450 200" fill="none"
+        stroke="#ffffff" stroke-width="22" stroke-linecap="round" opacity="0.22"/>
+
+  <!-- Prompt: chevron + cursor -->
+  <path d="M 352 400 L 490 512 L 352 624" fill="none" stroke="#f4fbfc"
+        stroke-width="66" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="530" y="588" width="172" height="58" rx="16" fill="#f0c674" filter="url(#glow)" opacity="0.7"/>
+  <rect x="530" y="588" width="172" height="58" rx="16" fill="#f0c674"/>
+
+  <!-- Subtle edge highlight on the rim -->
+  <rect x="102" y="102" width="820" height="820" rx="183" fill="none"
+        stroke="#ffffff" stroke-width="3" opacity="0.12"/>
+</svg>
