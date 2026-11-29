@@ -63,6 +63,14 @@ instead (Segoe UI Emoji, Apple Color Emoji, or Noto Color Emoji on most Linux de
 cargo build --release --no-default-features
 ```
 
+### Linux user install
+
+Run `scripts/install-linux.sh` from the checkout to build the release binary and
+install it in `~/.local/bin` without root privileges. The script also installs
+the Wellterm application launcher and icons under `$XDG_DATA_HOME` (default
+`~/.local/share`). Launch Wellterm from the applications menu, or run `wellterm`
+with `~/.local/bin` on your `PATH`. Rerun the script to update.
+
 ### macOS app bundle
 
 ```sh
